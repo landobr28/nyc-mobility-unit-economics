@@ -279,6 +279,7 @@ def build_report() -> None:
     pca_cargas = pd.read_csv(TABLES_DIR / "14_pca_cargas.csv")
     pca_meta = json.loads((TABLES_DIR / "13_pca_resumen.json").read_text(encoding="utf-8"))
     tfinal_res = pd.read_csv(TABLES_DIR / "16_resumen_t_final.csv").set_index("metrica")["valor"]
+    diccionario = pd.read_csv(TABLES_DIR / "17_diccionario_t_final.csv")
 
     doc = DocxBuilder()
 
@@ -601,7 +602,7 @@ def build_report() -> None:
         "Estado de la T final",
         f"{tfinal_res['filas_totales']} viajes | {tfinal_res['columnas']} columnas | {tfinal_res['servicios']} servicios | "
         f"{tfinal_res['pct_hvfhv']} HVFHV | {tfinal_res['pct_tip_observable']} con propina observable | "
-        "Diccionario completo en `docs/diccionario_datos.md`; perfil de calidad en `outputs/tables/18_calidad_t_final.csv`.",
+        "Diccionario completo en el Anexo A y en `docs/diccionario_datos.md`; perfil de calidad en `outputs/tables/18_calidad_t_final.csv`.",
         fill="EFF6FF",
         border="1E3A8A",
     )
@@ -669,6 +670,38 @@ def build_report() -> None:
         "Requisitos: Python 3.11+, DuckDB, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Bokeh y Pillow. Tiempo estimado en un equipo de 8 núcleos: descarga 5–15 min, construcción de la base 2–5 min, análisis y reportes 2–4 min. La validación automática (`scripts/05_validar_resultados.py`) verifica que las 18 tablas, las 8 figuras y los totales clave coincidan con los publicados.",
         italic=True,
         size_pt=9.3,
+        color="475569",
+    )
+
+    # ---------------- ANEXO A ----------------
+    doc.add_page_break()
+    doc.add_h1("Anexo A. Diccionario de Datos de la T Final")
+    doc.add_paragraph(
+        "Contrato de las 36 columnas de la T final (72,641,491 viajes, Q3 2026). "
+        "Cada fila documenta el tipo, el grupo analítico, la descripción funcional, el rol de modelado y el riesgo de fuga. "
+        "El riesgo de fuga indica si la variable puede usarse como feature: 'Alta para predecir total' significa que debe excluirse "
+        "al modelar la tarifa total; para propinas, deben excluirse tips, total y tip_pct."
+    )
+    dic_rows = []
+    for _, r in diccionario.iterrows():
+        dic_rows.append([
+            str(r["column_name"]),
+            str(r["tipo"]),
+            str(r["grupo"]),
+            str(r["descripcion"]),
+            str(r["rol_modelado"]),
+            str(r["riesgo_fuga"]),
+        ])
+    doc.add_table(
+        ["Columna", "Tipo", "Grupo", "Descripción", "Rol de modelado", "Riesgo de fuga"],
+        dic_rows,
+        col_widths=[1500, 900, 1000, 3060, 1500, 1400],
+    )
+    doc.add_paragraph(
+        "Fuente: elaboración propia a partir de los esquemas de NYC TLC y de las transformaciones del pipeline. "
+        "La versión operativa de este diccionario se genera automáticamente en outputs/tables/17_diccionario_t_final.csv y docs/diccionario_datos.md.",
+        italic=True,
+        size_pt=9.0,
         color="475569",
     )
 

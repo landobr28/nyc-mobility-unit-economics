@@ -11,7 +11,7 @@ Análisis reproducible de **73,273,894 registros crudos** de la NYC Taxi & Limou
 
 | Entregable | Archivo | Descripción |
 |---|---|---|
-| **Documento ejecutivo** | [`reports/Proyecto_Modulo1_Unit_Economics_Movilidad_NYC.docx`](reports/Proyecto_Modulo1_Unit_Economics_Movilidad_NYC.docx) | Informe de 14 páginas sin código, con planteamiento, diccionario, limpieza, EDA, PCA, T final y conclusiones. |
+| **Documento ejecutivo** | [`reports/Proyecto_Modulo1_Unit_Economics_Movilidad_NYC.docx`](reports/Proyecto_Modulo1_Unit_Economics_Movilidad_NYC.docx) | Informe de 17 páginas sin código, con planteamiento, limpieza, EDA, PCA, T final, conclusiones y Anexo A con el diccionario completo. |
 | **Versión PDF** | [`reports/Proyecto_Modulo1_Unit_Economics_Movilidad_NYC.pdf`](reports/Proyecto_Modulo1_Unit_Economics_Movilidad_NYC.pdf) | Copia de lectura rápida del documento ejecutivo. |
 | **Dashboard interactivo** | [`dashboard/dashboard_ejecutivo_nyc.html`](dashboard/dashboard_ejecutivo_nyc.html) | HTML autocontenido (Bokeh) con 6 pestañas; no requiere servidor ni internet. |
 | **Notebook reproducible** | [`notebooks/01_analisis_nyc_mobility.ipynb`](notebooks/01_analisis_nyc_mobility.ipynb) | Narrativa ejecutable de todo el análisis, con salidas y 8 visualizaciones. |
