@@ -43,6 +43,10 @@ def execute_notebook(env: dict[str, str]) -> None:
     import nbformat
     from nbclient import NotebookClient
 
+    # El kernel hereda el entorno del proceso: propaga el directorio de datos
+    # alternativo para que el notebook use la misma base que el pipeline.
+    os.environ["TLC_DATA_DIR"] = env["TLC_DATA_DIR"]
+
     notebook_path = PROYECTO_DIR / "notebooks" / "01_analisis_nyc_mobility.ipynb"
     nb = nbformat.read(notebook_path, as_version=4)
     client = NotebookClient(
