@@ -351,7 +351,7 @@ def build_report() -> None:
     ])
     doc.add_rich_paragraph([
         ("Archivos integrados: ", True),
-        ("Nueve archivos en formato columnar Apache Parquet correspondientes a julio, agosto y septiembre de 2026 para los tres servicios con desglose tarifario completo (Yellow Taxi, Green Taxi y High-Volume For-Hire Vehicle / HVFHV), cruzados con el catálogo oficial taxi_zone_lookup.csv (265 zonas geográficas y 6 distritos/aeropuertos).", False),
+        ("Nueve archivos en formato columnar Apache Parquet correspondientes a julio, agosto y septiembre de 2026 para los tres servicios con desglose tarifario completo (Yellow Taxi, Green Taxi y High-Volume For-Hire Vehicle / HVFHV), cruzados con el catálogo oficial taxi_zone_lookup.csv (265 zonas geográficas: los 5 boroughs, los aeropuertos y la zona desconocida).", False),
     ])
     doc.add_rich_paragraph([
         ("Criterio de exclusión y privacidad: ", True),
