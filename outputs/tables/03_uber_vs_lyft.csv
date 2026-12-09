@@ -1,0 +1,3 @@
+license,plataforma,viajes,share_app_pct,gasto_total_musd,tarifa_base_musd,pago_conductor_musd,margen_bruto_plataforma_musd,take_rate_fare_pct,ticket_promedio,fare_promedio,pago_conductor_promedio,margen_plataforma_por_viaje,usd_por_milla,pago_conductor_usd_hora,propina_pct_fare,pct_shared_match
+HV0003,Uber,45405583,72.8,1600.49,1273.68,993.3,280.39,22.01,35.25,28.05,21.88,6.18,6.98,65.4,4.27,1.12
+HV0005,Lyft,16967555,27.2,557.55,446.89,338.49,108.39,24.26,32.86,26.34,19.95,6.39,6.91,64.01,5.38,0.03

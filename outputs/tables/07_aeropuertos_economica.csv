@@ -1,0 +1,12 @@
+segmento,service,viajes,pct_viajes_servicio,ingresos_musd,pct_ingresos_servicio,ticket_promedio,millas_promedio,usd_por_milla,driver_pay_usd_hora
+JFK Airport,HVFHV,1128320,1.81,116.74,5.41,103.46,18.19,5.69,78.32
+JFK Airport,Yellow,433605,4.27,34.29,10.97,79.07,15.01,5.27,
+JFK Airport,Green,17,0.01,0.0,0.02,47.37,8.26,5.74,
+LaGuardia Airport,HVFHV,1276306,2.05,107.33,4.97,84.09,11.64,7.23,74.87
+LaGuardia Airport,Yellow,267191,2.63,18.73,5.99,70.11,9.67,7.25,
+LaGuardia Airport,Green,28,0.02,0.0,0.09,105.14,8.46,12.43,
+Newark Airport,Yellow,59,0.0,0.01,0.0,133.43,10.93,12.21,
+Newark Airport,HVFHV,6,0.0,0.0,0.0,64.12,10.75,5.96,89.36
+No Aeropuerto (Urbano),HVFHV,59968506,96.14,1933.97,89.62,32.25,4.58,7.04,64.03
+No Aeropuerto (Urbano),Yellow,9446439,93.09,259.55,83.04,27.48,2.98,9.23,
+No Aeropuerto (Urbano),Green,121014,99.96,3.29,99.89,27.17,3.6,7.55,

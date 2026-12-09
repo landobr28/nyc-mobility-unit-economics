@@ -1,0 +1,10 @@
+componente,autovalor,var_explicada_pct,var_acumulada_pct,criterio_kaiser,retenido_85pct
+PC1,5.0144,55.71,55.71,Si,Si
+PC2,1.644,18.27,73.98,Si,Si
+PC3,0.9452,10.5,84.48,No,Si
+PC4,0.8659,9.62,94.1,No,Si
+PC5,0.3444,3.83,97.93,No,No
+PC6,0.0945,1.05,98.98,No,No
+PC7,0.0676,0.75,99.73,No,No
+PC8,0.0169,0.19,99.92,No,No
+PC9,0.0073,0.08,100.0,No,No

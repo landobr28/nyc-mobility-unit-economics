@@ -1,0 +1,4 @@
+service,viajes,pct_viajes,ingresos_musd,pct_ingresos,tarifa_base_musd,ticket_promedio,ticket_mediano,millas_promedio,minutos_promedio,velocidad_mph,usd_por_milla,ingreso_bruto_hora_ocupada,propinas_musd,propina_pct_fare,pct_viajes_con_propina,pago_conductor_musd,pago_conductor_hora_ocupada,take_rate_pct_sobre_fare
+HVFHV,62373138,85.86,2158.04,87.23,1720.57,34.6,23.96,4.97,19.7,15.15,6.96,105.4,78.38,4.56,19.22,1331.79,65.04,22.6
+Yellow,10147294,13.97,312.58,12.63,220.26,30.8,24.05,3.67,17.85,12.32,8.4,103.53,28.63,13.0,59.03,,,
+Green,121059,0.17,3.29,0.13,2.25,27.2,21.23,3.6,17.44,12.39,7.55,93.54,0.33,14.45,60.94,,,

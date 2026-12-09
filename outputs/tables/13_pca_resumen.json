@@ -1,0 +1,24 @@
+{
+  "n_muestra": 150000,
+  "variables": [
+    "miles",
+    "minutes",
+    "speed_mph",
+    "fare",
+    "driver_pay",
+    "total",
+    "usd_per_mile",
+    "tip_pct",
+    "take_rate"
+  ],
+  "componentes_85pct": 4,
+  "componentes_kaiser": 2,
+  "componentes_retenidos": 4,
+  "varianza_acumulada_retenida_pct": 94.1,
+  "varianza_pc1_pct": 55.71,
+  "varianza_pc2_pct": 18.27,
+  "varianza_pc3_pct": 10.5,
+  "varianza_pc4_pct": 9.62,
+  "metodo": "Estandarizacion z-score + PCA (sklearn), muestra reservoir reproducible",
+  "random_state": 42
+}

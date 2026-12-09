@@ -1,0 +1,5 @@
+service,registros_crudos,desc_fecha_fuera_q3,desc_dropoff_invalido,desc_distancia_anomala,desc_duracion_anomala,desc_montos_anomalos,registros_limpios,registros_descartados,pct_retenido
+HVFHV,62402410.0,0.0,3.0,16020.0,5532.0,7717.0,62373138.0,29272.0,99.95
+Yellow,10742869.0,29.0,133703.0,389665.0,35875.0,36303.0,10147294.0,595575.0,94.46
+Green,128615.0,13.0,73.0,5587.0,1726.0,157.0,121059.0,7556.0,94.13
+TOTAL,73273894.0,42.0,133779.0,411272.0,43133.0,44177.0,72641491.0,632403.0,99.14

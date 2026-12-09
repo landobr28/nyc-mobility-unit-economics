@@ -1,0 +1,27 @@
+# Datos: se reconstruyen desde la fuente oficial, no se versionan.
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+duckdb_tmp/
+
+# Entornos y cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
+*.part

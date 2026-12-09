@@ -1,0 +1,23 @@
+borough,service,viajes,pct_dentro_servicio,ingresos_musd,ticket_promedio,usd_por_milla
+Manhattan,Green,70218,58.0,1.62,23.09,8.26
+Queens,Green,28958,23.92,0.96,33.0,7.02
+Brooklyn,Green,18188,15.02,0.57,31.52,7.38
+Bronx,Green,3434,2.84,0.13,38.36,5.39
+Unknown,Green,172,0.14,0.0,24.54,8.75
+N/A,Green,62,0.05,0.0,77.29,6.21
+Staten Island,Green,27,0.02,0.0,35.69,5.61
+Manhattan,HVFHV,21953785,35.2,943.89,42.99,8.38
+Brooklyn,HVFHV,16781437,26.9,461.78,27.52,6.74
+Queens,HVFHV,14273439,22.88,534.25,37.43,6.02
+Bronx,HVFHV,8354830,13.39,191.2,22.88,5.44
+Staten Island,HVFHV,1006234,1.61,26.83,26.66,5.37
+N/A,HVFHV,3407,0.01,0.1,30.11,4.92
+EWR,HVFHV,6,0.0,0.0,64.12,5.96
+Manhattan,Yellow,8870182,87.41,235.62,26.56,9.6
+Queens,Yellow,916806,9.03,62.95,68.66,5.97
+Brooklyn,Yellow,302346,2.98,11.63,38.47,6.79
+Bronx,Yellow,46760,0.46,1.82,38.91,5.36
+Unknown,Yellow,8409,0.08,0.31,37.19,7.49
+N/A,Yellow,1748,0.02,0.18,104.55,10.46
+Staten Island,Yellow,984,0.01,0.05,51.87,4.91
+EWR,Yellow,59,0.0,0.01,133.43,12.21

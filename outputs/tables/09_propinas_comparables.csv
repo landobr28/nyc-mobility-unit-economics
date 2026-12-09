@@ -1,0 +1,8 @@
+segmento_pago,viajes,fare_promedio,propina_promedio,propina_pct_fare,pct_con_propina
+HVFHV (App),62373138,27.59,1.26,4.56,19.22
+Yellow (Tarjeta),6367262,19.64,4.36,22.21,91.33
+Yellow (Otro),2844913,26.49,0.3,1.14,6.13
+Yellow (Efectivo),935119,21.23,0.0,0.0,0.01
+Green (Tarjeta),78327,19.82,4.01,20.23,91.33
+Green (Efectivo),22133,18.61,0.0,0.0,0.0
+Green (Otro),20599,13.94,0.54,3.91,10.9

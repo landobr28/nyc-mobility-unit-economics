@@ -1,0 +1,23 @@
+metrica,valor
+filas_totales,"72,641,491"
+columnas,36
+servicios,3
+fecha_min,2026-07-01 00:00:00
+fecha_max,2026-09-30 23:59:59
+viajes_hvfhv,"62,373,138"
+pct_hvfhv,85.86%
+viajes_yellow,"10,147,294"
+pct_yellow,13.97%
+viajes_green,"121,059"
+pct_green,0.17%
+viajes_con_propina,"18,050,201"
+pct_con_propina,24.85%
+viajes_tip_observable,"68,818,727"
+pct_tip_observable,94.74%
+viajes_aeropuerto,"3,105,532"
+pct_aeropuerto,4.28%
+viajes_manhattan,"30,894,185"
+pct_manhattan,42.53%
+target_total,total (regresion)
+target_tip,target_tip: 1 si tips > 0 (clasificacion)
+filtro_propinas,target_tip_observable = 1 para evitar sesgo de efectivo
