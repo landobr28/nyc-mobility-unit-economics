@@ -18,6 +18,7 @@ Análisis reproducible de **73,273,894 registros crudos** de la NYC Taxi & Limou
 | **Diccionario de datos** | [`docs/diccionario_datos.md`](docs/diccionario_datos.md) | Contrato de las 36 columnas de la T final, roles de modelado y reglas anti-fuga. |
 | **Metodología** | [`docs/metodologia.md`](docs/metodologia.md) | Decisiones técnicas, filtros, supuestos y límites del análisis. |
 | **Guion de exposición** | [`docs/guion_exposicion_10min.md`](docs/guion_exposicion_10min.md) | Guion de 10 minutos alineado con las 6 pestañas del dashboard. |
+| **Guion de exposición (PDF)** | [`docs/guion_exposicion_10min.pdf`](docs/guion_exposicion_10min.pdf) | Versión imprimible del guion, con mapa de tiempos, preguntas probables y checklist. |
 
 ---
 
