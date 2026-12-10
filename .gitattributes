@@ -1,0 +1,13 @@
+# Archivos binarios: evitar conversiones de fin de linea que los corrompan
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.parquet binary
+*.duckdb binary
+
+# Notebooks: se versionan como texto UTF-8 con LF
+*.ipynb text eol=lf
